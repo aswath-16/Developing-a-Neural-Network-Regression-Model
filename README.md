@@ -53,9 +53,9 @@ Use the trained model to predict  for a new input value .
 
 ## PROGRAM
 
-### Name: Bristo AK
+### Name: ASWATH RAGAVAN MG
 
-### Register Number:212225230037
+### Register Number:212225230028
 
 
 ```
